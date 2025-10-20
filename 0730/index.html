@@ -1,0 +1,39 @@
+    <!DOCTYPE html>
+<html>
+<head>
+    <title>ESP Web Server</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: Helvetica, sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+        }
+        h1 {
+            color: #0F3376;
+            padding: 2vh;
+        }
+        .button {
+            font-size: 1.5rem;
+            margin: 5px;
+            width: 200px;
+            height: 80px;
+        }
+    </style>
+</head>
+<body>
+    <h1>ESP Web Server</h1>
+    <!-- <p>LED: """ + gpio[0] + '-' + gpio[1] + '-' + gpio[2] + '-' + gpio[3] + """ </p> -->
+    <p>  LED is ON  </p>
+    <div>
+        <a href="/?led=on"><button class="btn btn-warning button">LED 開</button></a>
+        <a href="/?led=off"><button class="btn btn-danger button">LED 關</button></a>
+        <a href="/?led2"><button class="btn btn-success button">LED2</button></a>
+        <a href="/?led3"><button class="btn btn-primary button">LED3</button></a>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
